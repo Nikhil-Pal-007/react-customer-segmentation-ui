@@ -1,16 +1,41 @@
-# React + Vite
+# React.js Component & Props Drilling Practice
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## About the Project
 
-Currently, two official plugins are available:
+This project was created as part of my journey to learn and understand React.js fundamentals.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+I built this project completely on my own, without using AI tools, to strengthen my understanding of React concepts through hands-on practice.
 
-## React Compiler
+The main focus of this project is to understand how React components work, how data is passed between components using props, and how props drilling works in a component hierarchy.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Concepts Practiced
 
-## Expanding the ESLint configuration
+- **React Components:** Creating and organizing reusable components.
+- **Props:** Passing data from parent components to child components.
+- **Props Drilling:** Passing data through multiple levels of components.
+- **Component Reusability:** Breaking the UI into smaller, manageable components.
+- **JSX:** Writing UI elements using JSX.
+- **JavaScript Array Methods:** Using `map()` to render dynamic content.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Technologies Used
+
+- React.js
+- JavaScript
+- HTML5
+- CSS3
+- Vite
+
+## Learning Objective
+
+The purpose of this project was not just to build a UI, but to understand the fundamentals of React by writing the code independently.
+
+Through this project, I gained practical experience with component-based architecture, data flow, and props drilling.
+
+## My Learning Approach
+
+I believe in learning concepts by implementing them myself rather than simply copying code. This project represents my independent effort to understand React fundamentals through practical implementation.
+
+## Author
+
+Created by **Nikhil**
+
